@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آزمایشگاه الگوریتم</title>
+<meta name="description" content="اجرای گام‌به‌گام شش الگوریتم کلاسیک با ورودی دلخواه، همراه با پیچیدگی زمانی و تعداد عملیات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">آزمایشگاه الگوریتم</a>
+  <button id="theme" class="icon" aria-label="تغییر بین تم تیره و روشن">◐</button>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>هر الگوریتم را<br>قدم‌به‌قدم ببین</h1>
+    <p>شش الگوریتم کلاسیک را با ورودی خودت اجرا کن و مراحل، تعداد عملیات و پیچیدگی را کنار هم ببین.</p>
+    <a class="btn" href="#lab">شروع اجرا</a>
+  </div>
+  <figure class="hero-viz">
+    <div id="hero-bars" class="bars" aria-hidden="true"></div>
+    <figcaption>مرتب‌سازی درجی، زنده روی یک آرایه تصادفی</figcaption>
+  </figure>
+</section>
+
+<main id="lab" class="lab">
+  <nav class="rail" id="rail" aria-label="فهرست الگوریتم‌ها"></nav>
+  <div class="stage">
+    <section class="panel">
+      <h2 id="aname"></h2>
+      <p id="adesc" class="mut"></p>
+      <div id="form"></div>
+      <button class="btn" id="run">اجرا</button>
+      <p id="err" class="err" role="alert"></p>
+    </section>
+    <section class="panel">
+      <h3>پیچیدگی</h3>
+      <div class="cx" id="cx"></div>
+      <p id="note" class="mut"></p>
+    </section>
+    <section class="panel" id="out" hidden>
+      <h3>نتیجه</h3>
+      <pre id="res" class="res"></pre>
+      <div class="cx" id="stats"></div>
+      <div id="viz" hidden>
+        <div id="bars" class="bars"></div>
+        <p class="legend"><i class="k a"></i>عنصر در حال جابه‌جایی<i class="k b"></i>عنصر دیگر<i class="k c"></i>مرتب‌شده</p>
+      </div>
+      <h3>مراحل اجرا</h3>
+      <div class="ctrl">
+        <button class="btn ghost" id="prev">قبلی</button>
+        <button class="btn ghost" id="next">بعدی</button>
+        <button class="btn ghost" id="play">پخش خودکار</button>
+        <button class="btn ghost" id="all">نمایش همه</button>
+        <span id="cnt" class="mut"></span>
+      </div>
+      <div id="steps" class="steps"></div>
+    </section>
+  </div>
+</main>
+
+<footer>پروژه دانشگاهی، ساخته‌شده با HTML، CSS و JavaScript</footer>
+<script src="script.js"></script>
+</body>
+</html>
